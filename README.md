@@ -10,11 +10,11 @@ Repositori ini adalah lampiran laporan Progres Akhir mata kuliah Manajemen Inves
 |---|---|
 | `index.html` | Halaman web mandiri berisi tabel dan grafik hasil analisis. Dapat dibuka langsung di peramban tanpa pemasangan apa pun. |
 | `README.md` | Berkas ini. Menjelaskan isi dan cara membaca lampiran. |
-| `MIP_CAPM_KEL_2_5B_REVISI.xlsx` | Perhitungan CAPM: return, beta, regresi, garis pasar modal, dan status valuasi. |
-| `MIP_APT_KEL_2_5B_REVISI.xlsx` | Perhitungan APT: data faktor, dua tahap regresi, dan valuasi saham. |
-| `MIP_MARKOWITZ_KEL_2_5B_REVISI.xlsx` | Perhitungan portofolio Markowitz: kovarians, frontier efisien Set A dan Set B, serta ukuran kinerja. |
+| `MIP_CAPM_KEL_2_5B.xlsx` | Perhitungan CAPM: return, beta, regresi, garis pasar modal, dan status valuasi. |
+| `MIP_APT_KEL_2_5B.xlsx` | Perhitungan APT: data faktor, dua tahap regresi, dan valuasi saham. |
+| `MIP_MARKOWITZ_KEL_2_5B.xlsx` | Perhitungan portofolio Markowitz: kovarians, frontier efisien Set A dan Set B, serta ukuran kinerja. |
 | `Project_MIP_ARIMA_ARCH_GARCH.ipynb` | Notebook Google Colab untuk peramalan ARIMA dan ARCH/GARCH. |
-| `Project_MIP_ARIMA_ARCH_GARCH_cetak.pdf` | Cetakan output notebook dalam format PDF, untuk dibaca tanpa menjalankan notebook. |
+| `Project_MIP_ARIMA_ARCH_GARCH.ipnyb.pdf` | Cetakan output notebook dalam format PDF, untuk dibaca tanpa menjalankan notebook. |
 
 ## Susunan halaman web
 
