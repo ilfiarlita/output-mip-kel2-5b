@@ -8,10 +8,15 @@ Repositori ini adalah lampiran laporan Progres Akhir mata kuliah Manajemen Inves
 
 | Berkas | Keterangan |
 |---|---|
-| `index.html` | Satu halaman web mandiri yang memuat tabel dan grafik hasil analisis. Dapat dibuka langsung di peramban tanpa pemasangan apa pun. |
+| `index.html` | Halaman web mandiri berisi tabel dan grafik hasil analisis. Dapat dibuka langsung di peramban tanpa pemasangan apa pun. |
 | `README.md` | Berkas ini. Menjelaskan isi dan cara membaca lampiran. |
+| `MIP_CAPM_KEL_2_5B_REVISI.xlsx` | Perhitungan CAPM: return, beta, regresi, garis pasar modal, dan status valuasi. |
+| `MIP_APT_KEL_2_5B_REVISI.xlsx` | Perhitungan APT: data faktor, dua tahap regresi, dan valuasi saham. |
+| `MIP_MARKOWITZ_KEL_2_5B_REVISI.xlsx` | Perhitungan portofolio Markowitz: kovarians, frontier efisien Set A dan Set B, serta ukuran kinerja. |
+| `Project_MIP_ARIMA_ARCH_GARCH.ipynb` | Notebook Google Colab untuk peramalan ARIMA dan ARCH/GARCH. |
+| `Project_MIP_ARIMA_ARCH_GARCH_cetak.pdf` | Cetakan output notebook dalam format PDF, untuk dibaca tanpa menjalankan notebook. |
 
-## Susunan halaman
+## Susunan halaman web
 
 Halaman `index.html` terbagi menjadi tujuh bagian yang mengikuti urutan analisis pada laporan. Bagian-bagian tersebut dapat dibuka lewat menu di bagian atas halaman.
 
@@ -23,16 +28,16 @@ Halaman `index.html` terbagi menjadi tujuh bagian yang mengikuti urutan analisis
 6. **ARIMA dan ARCH/GARCH**: pengujian data, pemilihan model, evaluasi data uji, dan ramalan lima hari.
 7. **Rekap status**: gabungan status CAPM, APT, keanggotaan set, dan bobot.
 
-## Sumber output
+## Hubungan halaman web dengan berkas lampiran
 
-Seluruh angka pada halaman berasal dari berkas kerja kelompok, yaitu tiga berkas Excel (CAPM, APT, Markowitz) dan satu notebook Google Colab (ARIMA dan ARCH/GARCH). Berkas tersebut tidak diunggah ke repositori ini. Tautan notebook: *(isi dengan tautan Colab kelompok)*.
+Setiap angka pada `index.html` berasal dari berkas pada tabel di atas. Bagian CAPM, APT, dan Markowitz bersumber dari tiga berkas Excel. Bagian ARIMA dan ARCH/GARCH bersumber dari notebook Colab. Tabel dan grafik pada halaman web mencantumkan nama berkas dan sheet sumbernya di bawah judul.
 
 ## Catatan pembacaan
 
 - Return, risiko (σ), dan alfa (α) ditampilkan dalam persen per hari.
 - Rp pada bagian ARIMA dan ARCH/GARCH adalah return harian portofolio Sharpe tertinggi Set A (ke-15).
 - Set A berisi saham undervalued menurut CAPM, sedangkan Set B berisi saham undervalued menurut APT.
-- Halaman ini hanya menyajikan output. Interpretasi dan pembahasan terdapat pada laporan.
+- Halaman web hanya menyajikan output. Interpretasi dan pembahasan terdapat pada laporan.
 
 ## Penggunaan AI
 
